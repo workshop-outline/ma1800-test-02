@@ -1,0 +1,39 @@
+
+a:link {
+  color: #000;
+  text-decoration: none;
+}
+
+a:visited {
+  color: blue;
+  text-decoration: none;
+}
+
+a:hover {
+  color:pink;
+  text-decoration: none;
+}
+
+a:active {
+  color: #000;
+  text-decoration: none;
+}
+
+
+body {
+    background: yellow;
+    margin: 0;
+    padding: 40px;
+  }
+
+  
+  pre {
+    font-family: monospace;
+    font-size: 28px;
+    line-height: 1.4;
+    color: black;
+  
+    white-space: pre-wrap;
+  }
+
+

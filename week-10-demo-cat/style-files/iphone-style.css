@@ -1,0 +1,49 @@
+/* CSS Document */
+/* Styling rules for Exercise 3: embedding text inside an iPhone frame */
+
+body {
+  font-family: sans-serif;
+}
+main {
+  /* Dimensions match the iPhone image */
+  width: 340px;
+  height: 580px;
+  margin: 50px auto;
+  position: relative;
+}
+
+main img {
+  width: 340px;
+  height: 580px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+
+#iphone {
+  /* This inner container represents the phone screen */
+  background: lightgray;
+  width: 231px;
+  height: 411px;
+  position: relative;
+  left: 50px;
+  top: 79px;
+  overflow: auto;
+  border-radius: 3px;
+  padding: 3px;
+}
+
+
+video,
+iframe {
+  width: 100%;
+}
+
+
+.video-box {
+  width: 231px;
+  margin-bottom: 40px;
+
+
+}
