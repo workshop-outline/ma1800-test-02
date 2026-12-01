@@ -1,0 +1,77 @@
+
+
+
+a:link {
+
+  color: #000;
+  text-decoration: none;
+
+}
+
+a:visited {
+
+  color: blue;
+  text-decoration: none;
+
+}
+
+a:hover {
+
+  color:pink;
+  text-decoration: none;
+}
+
+a:active {
+
+  color: #000;
+  text-decoration: none;
+}
+
+
+
+body {
+    background: yellow;
+    margin: 0;
+    padding: 40px;
+  }
+  
+  pre {
+    font-family: monospace;
+    font-size: 28px;
+    line-height: 1.4;
+    color: black;
+  
+    white-space: pre-wrap; /* keeps spaces and line breaks, but allows long lines to wrap */
+  }
+
+
+
+#myDIV {
+  border: 10px dashed red;
+  -webkit-animation: mymove 5s infinite; /* Chrome, Safari, Opera */
+  animation: mymove 1s infinite;
+
+margin-top:0px;
+font-size:1em;
+width: 900px;
+
+margin-left: 300px;
+background: gray;
+
+
+
+}
+
+/* Chrome, Safari, Opera */
+@-webkit-keyframes mymove {
+  50% {word-spacing: -170px;}
+50% {letter-spacing: 40px;}
+}
+
+
+/* Standard syntax */
+@keyframes mymove {
+  50% {word-spacing: -170px;}
+50% {letter-spacing: 40px;}
+
+}
